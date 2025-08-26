@@ -1,0 +1,1 @@
+export default function RegistrationForm(){ return <form>Form</form>; }
